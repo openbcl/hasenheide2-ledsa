@@ -1,5 +1,5 @@
 This repository uses two licences: MIT for the code, CC BY 4.0 for everything else.
-Copyright (c) 2026 Manuel Osburg, Anna Troff, Kristian Börger, Lukas Arnold (see CITATION.cff).
+Copyright (c) 2026 Manuel Osburg, Anna Troff, Kristian Börger, Alexander Belt, Lukas Arnold (see CITATION.cff).
 
 1. Code: MIT License
    Applies to the source code: all *.py and *.sh files (the analysis pipeline in 2_Analysis/LEDSA/, its tools/ and
