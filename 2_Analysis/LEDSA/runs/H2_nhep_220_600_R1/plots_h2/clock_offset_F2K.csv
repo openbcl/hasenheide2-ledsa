@@ -1,0 +1,8 @@
+# Uhrversatz-Kreuzkorrelation Einzelkamera-LEDSA vs. LEM (ledsa_h2_clock.py), Fenster (-30.0, 900.0) s; tau > 0: Kamerauhr geht vor, Versatz um +tau korrigieren
+run,cam,folder,led_array,z_lem_m,z_layer_m,tau_s,r_max,r_at_0
+H2_nhep_220_600_R1,B2,F2LL_B2,0,1.5,1.47,-4.2,0.991,0.9908
+H2_nhep_220_600_R1,B2,F2LL_B2,0,1.9,1.87,-16.6,0.9981,0.9964
+H2_nhep_220_600_R1,B2,F2LL_B2,0,2.3,2.28,12.5,0.9973,0.9961
+H2_nhep_220_600_R1,B3,F2LU_B3,0,1.5,1.47,7.6,0.987,0.9866
+H2_nhep_220_600_R1,B3,F2LU_B3,0,1.9,1.87,-4.9,0.9982,0.998
+H2_nhep_220_600_R1,B3,F2LU_B3,0,2.3,2.28,14.3,0.9995,0.998

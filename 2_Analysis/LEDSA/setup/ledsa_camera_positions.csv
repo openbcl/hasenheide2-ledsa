@@ -1,0 +1,16 @@
+# LEDSA-Kamerapositionen H2 (Angabe der Kollegen, 2026-10-12). Koordinaten in m im
+# Geometrie-System von Plan/Isometrie/FDS (Ursprung = Plan-Marke "Koord 000" = Innenecke F1 flurseitig-West;
+# x quer zur Fassade Richtung Fenster, y entlang des Gebaeudes Richtung F3, z ueber Boden). "-" = Position nicht genutzt.
+# Plan 24.07.: F1U/O, F2U/O, F2LO/U, F3U/O; F2LL/F2LU = Kameras in Plexiglas-Schutzkaesten ("Aqu") auf LED 2.2.
+# F1U/F2L/F2U/F3U standen wie in H1 hinter einer Scheibe in einer Kernbohrung (Angabe 2026-11-16): x = 0 = Scheibenebene,
+# Kamera ca. 5 cm dahinter (Angabe 2026-11-16, nicht vermessen); die Auswertung setzt die Kamera auf die Scheibe (kein
+# pane_distance; Strahl an der Scheibe dadurch <= 3 cm versetzt, zur LED hin auf 0).
+position_id,room,x_m,y_m,z_m,blickrichtung,note
+F1L,F1,,,,,nicht genutzt (keine Koordinaten)
+F1U,F1,0,2.513,1.968,+x (Fenster F1; LED 1),
+F2L,F2,0,6.996,0.973,+x (Fenster F2; LED 2.1),uebereinander mit F2U
+F2U,F2,0,6.996,2.02,+x (Fenster F2; LED 2.1),uebereinander mit F2L
+F2LL,F2,3.308,4.956,1.107,+y (LED 2.2 an der Ostwand),Plexiglaskasten (Aqu)
+F2LU,F2,2.808,5.07,1.756,+y (LED 2.2 an der Ostwand),Plexiglaskasten (Aqu)
+F3L,F3,,,,,nicht genutzt (keine Koordinaten)
+F3U,F3,0,12.675,2.078,+x (Fenster F3; LED 3),

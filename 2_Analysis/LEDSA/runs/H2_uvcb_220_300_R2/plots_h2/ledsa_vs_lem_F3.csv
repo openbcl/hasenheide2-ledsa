@@ -1,0 +1,5 @@
+reference_property,source,led_array,z_lem_m,z_layer_m,peak_ledsa,peak_lem,peak_lem_median,plateau_ledsa,plateau_lem,plateau_valid_s,ratio_peak,ratio_plateau,ratio_peak_lemmedian
+sum_col_val,F3U_B4,0,1.9000,1.8700,0.7283,0.7774,0.7790,0.5078,0.5259,632,0.9368,0.9655,0.9350
+sum_col_val,F3U_B4,0,2.3000,2.2800,0.7471,0.7926,0.7972,0.5112,0.5392,632,0.9426,0.9482,0.9371
+farbg_sum_col_val,F3U_B4,0,1.9000,1.8700,0.7377,0.7774,0.7790,0.5116,0.5259,632,0.9490,0.9726,0.9471
+farbg_sum_col_val,F3U_B4,0,2.3000,2.2800,0.7545,0.7926,0.7972,0.5138,0.5392,632,0.9520,0.9529,0.9465

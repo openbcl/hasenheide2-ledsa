@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# LEDSA working files that are regenerated from the raw images and not part of this repository
+2_Analysis/LEDSA/runs/**/analysis/channel*/
+2_Analysis/LEDSA/runs/**/analysis/tracked_positions.csv.gz
+2_Analysis/LEDSA/runs/*/*/plots/
+2_Analysis/LEDSA/runs/_logs/
+2_Analysis/LEDSA/**/s1scan*.png
+
+# PNG copies of the profile figures (the PDFs are tracked)
+2_Analysis/LEDSA/runs/*/plots_h2/*.png

@@ -1,0 +1,38 @@
+ledsa runs with the following arguments:
+Namespace(step_1=False, step_2=False, step_3=False, step_3_fast=False, config=None, restart=False, red=False, green=False, blue=False, rgb=False, coordinates=False, analysis=False, config_analysis=None, cc=False, cc_channels=[0, 1, 2], config_stacked=None, n_simulations=2, analysis_stacked=True, demo=False, setup=None, run=False, n_cores=None, acceptance_test=False, acceptance_test_debug=False)
+config_stacked.ini loaded.
+Stacked analysis: 2 LED array(s) x 1 channel(s) x 2 quantity(s), solver='linear'
+
+-- quantity=farbg_sum_col_val  array=0  channel=1 --
+StackedExtinctionCoefficients | led_array_id=0 | channel=1 | solver=linear | ref_prop=farbg_sum_col_val | simulations=[sim0(arr0), sim1(arr0)] | n_leds=300 | n_layers=25
+
+Images with indices [2 3 5 6 7 8] were used for calculating reference intensities.
+Images with indices [2 3 5 6 7 8] were used for calculating reference intensities.
+  [array 0] 647 time-aligned images from 2 simulations.
+  Time-alignment report: time_alignment_led_array_0.txt
+Saved: analysis\extinction_coefficients\linear\farbg_sum_col_val\extinction_coefficients_linear_channel_1_farbg_sum_col_val_led_array_0.csv
+
+-- quantity=farbg_sum_col_val  array=1  channel=1 --
+StackedExtinctionCoefficients | led_array_id=1 | channel=1 | solver=linear | ref_prop=farbg_sum_col_val | simulations=[sim0(arr1), sim1(arr1)] | n_leds=288 | n_layers=25
+
+Images with indices [2 3 5 6 7 8] were used for calculating reference intensities.
+Images with indices [2 3 5 6 7 8] were used for calculating reference intensities.
+  [array 1] 647 time-aligned images from 2 simulations.
+  Time-alignment report: time_alignment_led_array_1.txt
+Saved: analysis\extinction_coefficients\linear\farbg_sum_col_val\extinction_coefficients_linear_channel_1_farbg_sum_col_val_led_array_1.csv
+
+-- quantity=sum_col_val  array=0  channel=1 --
+StackedExtinctionCoefficients | led_array_id=0 | channel=1 | solver=linear | ref_prop=sum_col_val | simulations=[sim0(arr0), sim1(arr0)] | n_leds=300 | n_layers=25
+
+Images with indices [2 3 5 6 7 8] were used for calculating reference intensities.
+Images with indices [2 3 5 6 7 8] were used for calculating reference intensities.
+  [array 0] 647 time-aligned images from 2 simulations.
+Saved: analysis\extinction_coefficients\linear\sum_col_val\extinction_coefficients_linear_channel_1_sum_col_val_led_array_0.csv
+
+-- quantity=sum_col_val  array=1  channel=1 --
+StackedExtinctionCoefficients | led_array_id=1 | channel=1 | solver=linear | ref_prop=sum_col_val | simulations=[sim0(arr1), sim1(arr1)] | n_leds=288 | n_layers=25
+
+Images with indices [2 3 5 6 7 8] were used for calculating reference intensities.
+Images with indices [2 3 5 6 7 8] were used for calculating reference intensities.
+  [array 1] 647 time-aligned images from 2 simulations.
+Saved: analysis\extinction_coefficients\linear\sum_col_val\extinction_coefficients_linear_channel_1_sum_col_val_led_array_1.csv

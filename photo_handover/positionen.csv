@@ -1,0 +1,7 @@
+﻿position,raum,x_m,y_m,z_m,pane_distance_m,x_bcl_fds_m,blickrichtung,sichtbare_led,aufbau
+F1U,F1,-0.05,2.513,1.968,0.05,0.0,+x (Fenster F1; LED 1),LED 1,Kamera im Flur ca. 5 cm hinter der Scheibe einer Kernbohrung (Scheibe bei x = 0)
+F2L,F2,-0.05,6.996,0.973,0.05,0.0,+x (Fenster F2; LED 2.1),LED 2.1 (LED 2.2 am Bildrand angeschnitten),Kamera im Flur ca. 5 cm hinter der Scheibe einer Kernbohrung (Scheibe bei x = 0)
+F2U,F2,-0.05,6.996,2.02,0.05,0.0,+x (Fenster F2; LED 2.1),LED 2.1 (LED 2.2 am Bildrand angeschnitten),Kamera im Flur ca. 5 cm hinter der Scheibe einer Kernbohrung (Scheibe bei x = 0)
+F2LL,F2,3.308,4.956,1.107,,3.308,+y (LED 2.2),LED 2.2,Kamera im Plexiglas-Schutzkasten im Raum
+F2LU,F2,2.808,5.07,1.756,,2.808,+y (LED 2.2),LED 2.2,Kamera im Plexiglas-Schutzkasten im Raum
+F3U,F3,-0.05,12.675,2.078,0.05,0.0,+x (Fenster F3; LED 3),LED 3,Kamera im Flur ca. 5 cm hinter der Scheibe einer Kernbohrung (Scheibe bei x = 0)

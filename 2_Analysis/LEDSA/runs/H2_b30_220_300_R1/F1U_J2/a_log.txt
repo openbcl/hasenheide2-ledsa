@@ -1,0 +1,76 @@
+<LEDSA_0.13.0>\ledsa\analysis\ExtinctionCoefficients.py:357: UserWarning: In the process of normalisation 26 value(s) exceed(s) 8% tolerance of relative deviation against mean intensities! You might check the reference images.
+  img_id=1, led_id=0, rel. deviation = 96.54%
+  img_id=1, led_id=1, rel. deviation = 9.14%
+  img_id=1, led_id=2, rel. deviation = 10.63%
+  img_id=1, led_id=3, rel. deviation = 10.39%
+  img_id=1, led_id=8, rel. deviation = 15.41%
+  img_id=1, led_id=10, rel. deviation = 7.91%
+  img_id=1, led_id=15, rel. deviation = 8.16%
+  img_id=1, led_id=16, rel. deviation = 8.18%
+  img_id=1, led_id=36, rel. deviation = 7.89%
+  img_id=1, led_id=48, rel. deviation = 7.83%
+  img_id=1, led_id=78, rel. deviation = 8.65%
+  img_id=1, led_id=124, rel. deviation = 8.34%
+  img_id=1, led_id=149, rel. deviation = 11.25%
+  img_id=3, led_id=0, rel. deviation = 13.19%
+  img_id=3, led_id=1, rel. deviation = 7.92%
+  img_id=3, led_id=22, rel. deviation = 8.83%
+  img_id=3, led_id=35, rel. deviation = 7.94%
+  img_id=3, led_id=131, rel. deviation = 7.75%
+  img_id=3, led_id=149, rel. deviation = 12.82%
+  img_id=4, led_id=0, rel. deviation = 10.54%
+  img_id=5, led_id=0, rel. deviation = 13.70%
+  img_id=6, led_id=0, rel. deviation = 13.11%
+  img_id=8, led_id=0, rel. deviation = 10.19%
+  img_id=9, led_id=0, rel. deviation = 11.28%
+  img_id=10, led_id=0, rel. deviation = 9.57%
+  img_id=11, led_id=0, rel. deviation = 8.19%
+  check_intensity_normalization(ref_img_data, ref_intensities, self.reference_property)
+<LEDSA_0.13.0>\ledsa\analysis\ExtinctionCoefficients.py:357: UserWarning: In the process of normalisation 26 value(s) exceed(s) 8% tolerance of relative deviation against mean intensities! You might check the reference images.
+  img_id=1, led_id=0, rel. deviation = 96.47%
+  img_id=1, led_id=1, rel. deviation = 9.13%
+  img_id=1, led_id=2, rel. deviation = 10.62%
+  img_id=1, led_id=3, rel. deviation = 10.39%
+  img_id=1, led_id=8, rel. deviation = 15.40%
+  img_id=1, led_id=10, rel. deviation = 7.91%
+  img_id=1, led_id=15, rel. deviation = 8.15%
+  img_id=1, led_id=16, rel. deviation = 8.17%
+  img_id=1, led_id=36, rel. deviation = 7.89%
+  img_id=1, led_id=48, rel. deviation = 7.81%
+  img_id=1, led_id=78, rel. deviation = 8.64%
+  img_id=1, led_id=124, rel. deviation = 8.32%
+  img_id=1, led_id=149, rel. deviation = 11.23%
+  img_id=3, led_id=0, rel. deviation = 13.18%
+  img_id=3, led_id=1, rel. deviation = 7.93%
+  img_id=3, led_id=22, rel. deviation = 8.82%
+  img_id=3, led_id=35, rel. deviation = 7.94%
+  img_id=3, led_id=131, rel. deviation = 7.74%
+  img_id=3, led_id=149, rel. deviation = 12.80%
+  img_id=4, led_id=0, rel. deviation = 10.54%
+  img_id=5, led_id=0, rel. deviation = 13.69%
+  img_id=6, led_id=0, rel. deviation = 13.10%
+  img_id=8, led_id=0, rel. deviation = 10.19%
+  img_id=9, led_id=0, rel. deviation = 11.26%
+  img_id=10, led_id=0, rel. deviation = 9.56%
+  img_id=11, led_id=0, rel. deviation = 8.18%
+  check_intensity_normalization(ref_img_data, ref_intensities, self.reference_property)
+ledsa runs with the following arguments:
+Namespace(step_1=False, step_2=False, step_3=False, step_3_fast=False, config=None, restart=False, red=False, green=False, blue=False, rgb=False, coordinates=False, analysis=True, config_analysis=None, cc=False, cc_channels=[0, 1, 2], config_stacked=None, n_simulations=2, analysis_stacked=False, demo=False, setup=None, run=False, n_cores=None, acceptance_test=False, acceptance_test_debug=False)
+config.ini loaded
+config_analysis.ini loaded!
+Using linear solver for extinction coefficient calculation.
+Note: weighting_preference and weighting_curvature parameters are ignored when using the linear solver.
+Quantities to analyse: farbg_sum_col_val sum_col_val
+
+-- quantity=farbg_sum_col_val  array=0  channel=1 --
+Calculation of extinction coefficients runs on 8 cpus!
+config.ini loaded
+Loading fit parameters...
+866 of 866 loaded.
+Images with indices [ 1  3  4  5  6  7  8  9 10 11] were used for calculating reference intensities.
+analysis\extinction_coefficients\linear\farbg_sum_col_val\extinction_coefficients_linear_channel_1_farbg_sum_col_val_led_array_0.csv created!
+
+-- quantity=sum_col_val  array=0  channel=1 --
+Calculation of extinction coefficients runs on 8 cpus!
+Images with indices [ 1  3  4  5  6  7  8  9 10 11] were used for calculating reference intensities.
+analysis\extinction_coefficients\linear\sum_col_val\extinction_coefficients_linear_channel_1_sum_col_val_led_array_0.csv created!

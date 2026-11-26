@@ -1,0 +1,2 @@
+image_path,analysis_step,error_type,error_message
+<H2_IMAGES_ROOT>\H2_b30_220_300_R2\3_LEDSA\26-08-12_V2_J1_F2U\2C6A1833.CR3,extraction of the LED intensities,LibRawDataError,Data error or unsupported file format

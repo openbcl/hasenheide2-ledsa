@@ -1,0 +1,2 @@
+# Keep every file byte for byte (no line-ending conversion): result tables are compared by content and hash.
+* -text
